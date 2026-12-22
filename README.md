@@ -4,8 +4,6 @@ Man sieht den Zustand der Welt nicht, sondern bekommt nur unzuverlässige Meldun
 
 **[→ Demo live ausprobieren](https://sebastianhanisch-pomdp-verfahrenswahl-demo.streamlit.app/)** · [GitHub](https://github.com/sebastianhanisch-net/pomdp-verfahrenswahl-demo)
 
-*Die Live-Adresse gilt erst nach dem Deploy der App; bis dahin führt sie ins Leere.*
-
 Teil der Reihe „Teilbeobachtbare Entscheidungen“: [Reicht die letzte Meldung?](https://github.com/sebastianhanisch-net/verdeckter-zustand-demo), [Wie sicher muss man sein?](https://github.com/sebastianhanisch-net/belief-demo), [Was ist ein Belief wert?](https://github.com/sebastianhanisch-net/belief-wertfunktion-demo), [Abkürzungen beim Entscheiden unter Unsicherheit](https://github.com/sebastianhanisch-net/punktbasiert-demo), [Wie weit zurück?](https://github.com/sebastianhanisch-net/gedaechtnis-fenster-demo) und [Lernen, ohne alles zu sehen](https://github.com/sebastianhanisch-net/pomdp-lernen-demo).
 
 ## Was man sieht
