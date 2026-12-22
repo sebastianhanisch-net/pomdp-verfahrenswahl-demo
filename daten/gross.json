@@ -1,0 +1,1320 @@
+{
+"stand": "2026-12-22",
+"aufgaben": [
+{
+"spez": [
+"gang",
+8,
+7,
+0.9,
+-30.0
+],
+"qmdp_schranke": 22.020503321035115,
+"fib": 19.022175445072442,
+"punkt": 11.349846793120918,
+"punkte": 1500,
+"schritte": 104,
+"cpu_schranke": 17.61,
+"regeln": {
+"blind": {
+"wert": -2.2940847382447433,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.703
+},
+"qmdp": {
+"wert": 9.837607656363616,
+"res": 0.001,
+"knoten": 4788,
+"sim": null,
+"se": null,
+"cpu": 0.938
+},
+"mls": {
+"wert": -20.305820253910223,
+"res": 0.01,
+"knoten": 12468,
+"sim": null,
+"se": null,
+"cpu": 1.828
+},
+"pbvi100_s1": {
+"wert": 9.877621449476534,
+"res": 0.001,
+"knoten": 4642,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.609
+},
+"marke100_s1": {
+"wert": 9.877621449476534,
+"res": 0.001,
+"knoten": 4642,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.75
+},
+"pbvi100_s101": {
+"wert": 9.877621449476534,
+"res": 0.001,
+"knoten": 4642,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.469
+},
+"marke100_s101": {
+"wert": 9.877621449476534,
+"res": 0.001,
+"knoten": 4642,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.766
+},
+"pbvi100_s2": {
+"wert": 9.877621449476534,
+"res": 0.001,
+"knoten": 4642,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.641
+},
+"marke100_s2": {
+"wert": 9.877623660767878,
+"res": 0.001,
+"knoten": 4649,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.75
+}
+}
+},
+{
+"spez": [
+"gang",
+8,
+7,
+0.7,
+-30.0
+],
+"qmdp_schranke": 22.020503321035115,
+"fib": 15.470067141402778,
+"punkt": 7.15745299808248,
+"punkte": 1500,
+"schritte": 63,
+"cpu_schranke": 10.86,
+"regeln": {
+"blind": {
+"wert": -2.2940847382447433,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.609
+},
+"qmdp": {
+"wert": 0.7443695952489023,
+"res": 0.001,
+"knoten": 12834,
+"sim": null,
+"se": null,
+"cpu": 1.969
+},
+"mls": {
+"wert": -78.74051639943549,
+"res": 0.03,
+"knoten": 6470,
+"sim": null,
+"se": null,
+"cpu": 1.234
+},
+"pbvi100_s1": {
+"wert": 0.8061073112524924,
+"res": 0.001,
+"knoten": 11604,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.859
+},
+"marke100_s1": {
+"wert": 0.7817731855494954,
+"res": 0.001,
+"knoten": 12486,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.984
+},
+"pbvi100_s101": {
+"wert": 0.8038576904907395,
+"res": 0.001,
+"knoten": 11678,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.375
+},
+"marke100_s101": {
+"wert": 0.7818615461865651,
+"res": 0.001,
+"knoten": 12481,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.094
+},
+"pbvi100_s2": {
+"wert": 0.8045181416872673,
+"res": 0.001,
+"knoten": 11479,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.172
+},
+"marke100_s2": {
+"wert": 0.7715240813290725,
+"res": 0.001,
+"knoten": 13249,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.219
+}
+}
+},
+{
+"spez": [
+"gang",
+12,
+11,
+0.9,
+-30.0
+],
+"qmdp_schranke": 7.976049643057994,
+"fib": 6.432580605711529,
+"punkt": 2.6071662990719866,
+"punkte": 1500,
+"schritte": 87,
+"cpu_schranke": 17.78,
+"regeln": {
+"blind": {
+"wert": -9.535608632824783,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.891
+},
+"qmdp": {
+"wert": 0.1294898438892909,
+"res": 0.01,
+"knoten": 2453,
+"sim": null,
+"se": null,
+"cpu": 1.062
+},
+"mls": {
+"wert": -37.40731558158593,
+"res": 0.03,
+"knoten": 23293,
+"sim": null,
+"se": null,
+"cpu": 5.141
+},
+"pbvi100_s1": {
+"wert": 0.12620282236257074,
+"res": 0.01,
+"knoten": 2339,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.656
+},
+"marke100_s1": {
+"wert": 0.12683159080684925,
+"res": 0.01,
+"knoten": 2457,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.109
+},
+"pbvi100_s101": {
+"wert": -0.16058650934704322,
+"res": 0.01,
+"knoten": 2875,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.109
+},
+"marke100_s101": {
+"wert": -19.999999999999975,
+"res": 0.001,
+"knoten": 6904,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.688
+},
+"pbvi100_s2": {
+"wert": 0.12683159080684925,
+"res": 0.01,
+"knoten": 2457,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.906
+},
+"marke100_s2": {
+"wert": 0.12683158082544993,
+"res": 0.01,
+"knoten": 2450,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.141
+}
+}
+},
+{
+"spez": [
+"gang",
+12,
+11,
+0.7,
+-30.0
+],
+"qmdp_schranke": 7.976049643057994,
+"fib": 4.1781773782603935,
+"punkt": -0.8409203962053705,
+"punkte": 1500,
+"schritte": 66,
+"cpu_schranke": 12.3,
+"regeln": {
+"blind": {
+"wert": -9.535608632824783,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.844
+},
+"qmdp": {
+"wert": -6.536207648284983,
+"res": 0.01,
+"knoten": 3006,
+"sim": null,
+"se": null,
+"cpu": 1.156
+},
+"mls": {
+"wert": -100.27211816543837,
+"res": 0.03,
+"knoten": 19941,
+"sim": null,
+"se": null,
+"cpu": 4.531
+},
+"pbvi100_s1": {
+"wert": -7.115447698615556,
+"res": 0.01,
+"knoten": 6996,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.375
+},
+"marke100_s1": {
+"wert": -19.999999999999975,
+"res": 0.0001,
+"knoten": 14243,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.344
+},
+"pbvi100_s101": {
+"wert": -6.469745525940597,
+"res": 0.01,
+"knoten": 4197,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.906
+},
+"marke100_s101": {
+"wert": -6.472817596872844,
+"res": 0.01,
+"knoten": 4276,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.375
+},
+"pbvi100_s2": {
+"wert": -10.883576805248191,
+"res": 0.01,
+"knoten": 15397,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 4.094
+},
+"marke100_s2": {
+"wert": -19.999999999999975,
+"res": 0.0001,
+"knoten": 14243,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.328
+}
+}
+},
+{
+"spez": [
+"gang",
+8,
+4,
+0.9,
+-30.0
+],
+"qmdp_schranke": 42.69021597006463,
+"fib": 14.182244634756616,
+"punkt": 7.491715761427418,
+"punkte": 1500,
+"schritte": 30,
+"cpu_schranke": 6.86,
+"regeln": {
+"blind": {
+"wert": -19.860823782413746,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.734
+},
+"qmdp": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"cpu": 1.328
+},
+"mls": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -71.04465842119095,
+"se": 0.902649626390125,
+"cpu": 1.391
+},
+"pbvi100_s1": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.659032860419458,
+"se": 0.12436185578754419,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.203
+},
+"marke100_s1": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.5
+},
+"pbvi100_s101": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.659032860419458,
+"se": 0.12436185578754419,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.328
+},
+"marke100_s101": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.453
+},
+"pbvi100_s2": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.659032860419458,
+"se": 0.12436185578754419,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.047
+},
+"marke100_s2": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.609
+}
+}
+},
+{
+"spez": [
+"gang",
+20,
+19,
+0.9,
+-30.0
+],
+"qmdp_schranke": -3.8198332650229503,
+"fib": -4.537504108014316,
+"punkt": -6.0448915249368085,
+"punkte": 2000,
+"schritte": 57,
+"cpu_schranke": 27.08,
+"regeln": {
+"blind": {
+"wert": -15.03491981449447,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 1.234
+},
+"qmdp": {
+"wert": -7.895473960769172,
+"res": 0.01,
+"knoten": 5164,
+"sim": null,
+"se": null,
+"cpu": 1.922
+},
+"mls": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -51.361934610948246,
+"se": 0.8091537208497159,
+"cpu": 1.641
+},
+"pbvi100_s1": {
+"wert": -8.27044493889875,
+"res": 0.01,
+"knoten": 12932,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 4.844
+},
+"marke100_s1": {
+"wert": -19.999999999999986,
+"res": 0.001,
+"knoten": 28543,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.594
+},
+"pbvi100_s101": {
+"wert": -8.67432940251041,
+"res": 0.01,
+"knoten": 14538,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 6.984
+},
+"marke100_s101": {
+"wert": -19.999999999999986,
+"res": 0.001,
+"knoten": 28543,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.656
+},
+"pbvi100_s2": {
+"wert": -7.890851218049889,
+"res": 0.01,
+"knoten": 5631,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.141
+},
+"marke100_s2": {
+"wert": -7.890746457603927,
+"res": 0.01,
+"knoten": 5710,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.234
+}
+}
+},
+{
+"spez": [
+"gang",
+20,
+19,
+0.7,
+-30.0
+],
+"qmdp_schranke": -3.8198332650229503,
+"fib": -5.577837250694801,
+"punkt": -7.792774277871833,
+"punkte": 2000,
+"schritte": 53,
+"cpu_schranke": 23.84,
+"regeln": {
+"blind": {
+"wert": -15.03491981449447,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 1.109
+},
+"qmdp": {
+"wert": -12.533735858500549,
+"res": 0.01,
+"knoten": 6663,
+"sim": null,
+"se": null,
+"cpu": 4.047
+},
+"mls": {
+"wert": -120.93976514698367,
+"res": 0.03,
+"knoten": 21532,
+"sim": null,
+"se": null,
+"cpu": 11.875
+},
+"pbvi100_s1": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.79742718233863,
+"se": 0.09341251169436461,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.875
+},
+"marke100_s1": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.859
+},
+"pbvi100_s101": {
+"wert": -13.164419001280956,
+"res": 0.01,
+"knoten": 22061,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 9.406
+},
+"marke100_s101": {
+"wert": -19.999999999999986,
+"res": 0.01,
+"knoten": 2258,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.781
+},
+"pbvi100_s2": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.79742718233863,
+"se": 0.09341251169436461,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.875
+},
+"marke100_s2": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.047
+}
+}
+},
+{
+"spez": [
+"zufall",
+12,
+3,
+4,
+0
+],
+"qmdp_schranke": 9.388868365283209,
+"fib": 5.380649931294029,
+"punkt": 5.020218918084113,
+"punkte": 800,
+"schritte": 68,
+"cpu_schranke": 6.86,
+"regeln": {
+"blind": {
+"wert": 4.322610329331813,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.359
+},
+"qmdp": {
+"wert": 4.724791096118174,
+"res": 0.001,
+"knoten": 12990,
+"sim": null,
+"se": null,
+"cpu": 1.281
+},
+"mls": {
+"wert": 2.5785456462703524,
+"res": 0.001,
+"knoten": 20488,
+"sim": null,
+"se": null,
+"cpu": 1.969
+},
+"pbvi100_s1": {
+"wert": 4.75637107701876,
+"res": 0.001,
+"knoten": 16118,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.938
+},
+"marke100_s1": {
+"wert": 4.756247116115656,
+"res": 0.001,
+"knoten": 16046,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.141
+},
+"pbvi100_s101": {
+"wert": 4.75637107701876,
+"res": 0.001,
+"knoten": 16118,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.938
+},
+"marke100_s101": {
+"wert": 4.756247121328657,
+"res": 0.001,
+"knoten": 16047,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.922
+},
+"pbvi100_s2": {
+"wert": 4.75637107701876,
+"res": 0.001,
+"knoten": 16118,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.906
+},
+"marke100_s2": {
+"wert": 4.756026554489601,
+"res": 0.001,
+"knoten": 14135,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.656
+}
+}
+},
+{
+"spez": [
+"zufall",
+25,
+3,
+4,
+0
+],
+"qmdp_schranke": 10.71921807308129,
+"fib": 4.143854845644275,
+"punkt": 3.670317510065653,
+"punkte": 800,
+"schritte": 74,
+"cpu_schranke": 9.38,
+"regeln": {
+"blind": {
+"wert": 2.041550823133493,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.484
+},
+"qmdp": {
+"wert": 3.326773435197166,
+"res": 0.001,
+"knoten": 5525,
+"sim": null,
+"se": null,
+"cpu": 1.062
+},
+"mls": {
+"wert": 1.5459748679453487,
+"res": 0.001,
+"knoten": 10197,
+"sim": null,
+"se": null,
+"cpu": 1.891
+},
+"pbvi100_s1": {
+"wert": 3.3280605818873505,
+"res": 0.001,
+"knoten": 5687,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.906
+},
+"marke100_s1": {
+"wert": 3.3280605818873505,
+"res": 0.001,
+"knoten": 5687,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.031
+},
+"pbvi100_s101": {
+"wert": 3.3280605818873505,
+"res": 0.001,
+"knoten": 5687,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.125
+},
+"marke100_s101": {
+"wert": 3.3280605818873505,
+"res": 0.001,
+"knoten": 5687,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.922
+},
+"pbvi100_s2": {
+"wert": 3.3280605818873505,
+"res": 0.001,
+"knoten": 5687,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.922
+},
+"marke100_s2": {
+"wert": 3.3280605818873505,
+"res": 0.001,
+"knoten": 5687,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.031
+}
+}
+},
+{
+"spez": [
+"zufall",
+50,
+3,
+4,
+0
+],
+"qmdp_schranke": 9.341752795086022,
+"fib": 2.36090958884889,
+"punkt": 2.032451747485943,
+"punkte": 800,
+"schritte": 77,
+"cpu_schranke": 11.92,
+"regeln": {
+"blind": {
+"wert": 0.806220839167715,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.859
+},
+"qmdp": {
+"wert": 1.7348444352194408,
+"res": 0.0001,
+"knoten": 6437,
+"sim": null,
+"se": null,
+"cpu": 1.031
+},
+"mls": {
+"wert": 1.1315011487681386,
+"res": 0.0001,
+"knoten": 17288,
+"sim": null,
+"se": null,
+"cpu": 4.812
+},
+"pbvi100_s1": {
+"wert": 1.7626081705710444,
+"res": 0.0001,
+"knoten": 9628,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.625
+},
+"marke100_s1": {
+"wert": 1.7626081705710444,
+"res": 0.0001,
+"knoten": 9628,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.438
+},
+"pbvi100_s101": {
+"wert": 1.7626081705710444,
+"res": 0.0001,
+"knoten": 9628,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.031
+},
+"marke100_s101": {
+"wert": 1.7626081705710444,
+"res": 0.0001,
+"knoten": 9628,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.016
+},
+"pbvi100_s2": {
+"wert": 1.7626081705710444,
+"res": 0.0001,
+"knoten": 9628,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.172
+},
+"marke100_s2": {
+"wert": 1.7626081705710444,
+"res": 0.0001,
+"knoten": 9628,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.109
+}
+}
+},
+{
+"spez": [
+"zufall",
+50,
+3,
+2,
+0
+],
+"qmdp_schranke": 10.41122555729172,
+"fib": 2.481518567866115,
+"punkt": 2.2109732782882086,
+"punkte": 800,
+"schritte": 97,
+"cpu_schranke": 8.11,
+"regeln": {
+"blind": {
+"wert": 2.2083001442564285,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 1.0
+},
+"qmdp": {
+"wert": 2.208309596968684,
+"res": 0.0001,
+"knoten": 87,
+"sim": null,
+"se": null,
+"cpu": 0.0
+},
+"mls": {
+"wert": -0.4447563974094784,
+"res": 0.0001,
+"knoten": 292,
+"sim": null,
+"se": null,
+"cpu": 0.047
+},
+"pbvi100_s1": {
+"wert": 2.208309596968684,
+"res": 0.0001,
+"knoten": 87,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.625
+},
+"marke100_s1": {
+"wert": 2.208309596968684,
+"res": 0.0001,
+"knoten": 87,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.016
+},
+"pbvi100_s101": {
+"wert": 2.208309596968684,
+"res": 0.0001,
+"knoten": 87,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.609
+},
+"marke100_s101": {
+"wert": 2.208309596968684,
+"res": 0.0001,
+"knoten": 87,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.016
+},
+"pbvi100_s2": {
+"wert": 2.208309596968684,
+"res": 0.0001,
+"knoten": 87,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.609
+},
+"marke100_s2": {
+"wert": 2.208309596968684,
+"res": 0.0001,
+"knoten": 87,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.0
+}
+}
+},
+{
+"spez": [
+"zufall",
+12,
+3,
+2,
+0
+],
+"qmdp_schranke": 12.420441916233333,
+"fib": 6.928260863686463,
+"punkt": 5.996325652182116,
+"punkte": 800,
+"schritte": 105,
+"cpu_schranke": 4.53,
+"v_stern": 5.856589749320008,
+"regeln": {
+"blind": {
+"wert": 5.726037478572407,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.391
+},
+"qmdp": {
+"wert": 5.856191094975529,
+"res": 0.0001,
+"knoten": 752,
+"sim": null,
+"se": null,
+"cpu": 0.031
+},
+"mls": {
+"wert": 3.488279272416806,
+"res": 0.0001,
+"knoten": 1948,
+"sim": null,
+"se": null,
+"cpu": 0.188
+},
+"pbvi100_s1": {
+"wert": 5.856597694155946,
+"res": 0.0001,
+"knoten": 630,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.516
+},
+"marke100_s1": {
+"wert": 5.856597694155946,
+"res": 0.0001,
+"knoten": 630,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.031
+},
+"pbvi100_s101": {
+"wert": 5.856597694155946,
+"res": 0.0001,
+"knoten": 630,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.562
+},
+"marke100_s101": {
+"wert": 5.856597694155946,
+"res": 0.0001,
+"knoten": 630,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.016
+},
+"pbvi100_s2": {
+"wert": 5.856597694155946,
+"res": 0.0001,
+"knoten": 630,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.516
+},
+"marke100_s2": {
+"wert": 5.856597694155946,
+"res": 0.0001,
+"knoten": 630,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.047
+}
+}
+},
+{
+"spez": [
+"zufall",
+25,
+3,
+2,
+0
+],
+"qmdp_schranke": 11.774942811438091,
+"fib": 5.162985926858419,
+"punkt": 4.989193965764991,
+"punkte": 800,
+"schritte": 89,
+"cpu_schranke": 5.94,
+"v_stern": 4.9867081201045025,
+"regeln": {
+"blind": {
+"wert": 4.9867081201045025,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.484
+},
+"qmdp": {
+"wert": 4.986717548826344,
+"res": 0.0001,
+"knoten": 153,
+"sim": null,
+"se": null,
+"cpu": 0.016
+},
+"mls": {
+"wert": 0.9732387025490515,
+"res": 0.0001,
+"knoten": 721,
+"sim": null,
+"se": null,
+"cpu": 0.078
+},
+"pbvi100_s1": {
+"wert": 4.986717548826344,
+"res": 0.0001,
+"knoten": 153,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.453
+},
+"marke100_s1": {
+"wert": 4.986717548826344,
+"res": 0.0001,
+"knoten": 153,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.0
+},
+"pbvi100_s101": {
+"wert": 4.986717548826344,
+"res": 0.0001,
+"knoten": 153,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.469
+},
+"marke100_s101": {
+"wert": 4.986717548826344,
+"res": 0.0001,
+"knoten": 153,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.0
+},
+"pbvi100_s2": {
+"wert": 4.986717548826344,
+"res": 0.0001,
+"knoten": 153,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.531
+},
+"marke100_s2": {
+"wert": 4.986717548826344,
+"res": 0.0001,
+"knoten": 153,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.016
+}
+}
+}
+]
+}

@@ -1,0 +1,901 @@
+{
+"stand": "2026-12-22",
+"aufgaben": {
+"tiger1": {
+"spez": [
+"tiger",
+0.85,
+1.0
+],
+"qmdp_schranke": 188.99999999999977,
+"fib": 87.17948718911336,
+"punkt": 19.37138711148425,
+"punkte": 13,
+"schritte": 294,
+"cpu_schranke": 0.53,
+"v_stern": 19.3713589520296,
+"vektoren": 9,
+"regeln": {
+"blind": {
+"wert": -20.00000923195263,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.297
+},
+"qmdp": {
+"wert": 19.37136837489097,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"cpu": 0.0
+},
+"mls": {
+"wert": -899.999999999999,
+"res": 0.0001,
+"knoten": 1,
+"sim": null,
+"se": null,
+"cpu": 0.0
+},
+"einmal": {
+"wert": -73.5897435897435,
+"res": 0.0001,
+"knoten": 3,
+"sim": null,
+"se": null,
+"cpu": 0.0
+},
+"pbvi50_s1": {
+"wert": 19.37136837489097,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.812
+},
+"marke50_s1": {
+"wert": 19.37136837489097,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.0
+},
+"pbvi50_s101": {
+"wert": 19.37136837489097,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.766
+},
+"marke50_s101": {
+"wert": 19.37136837489097,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.0
+},
+"pbvi50_s2": {
+"wert": 19.37136837489097,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.766
+},
+"marke50_s2": {
+"wert": 19.37136837489097,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.0
+},
+"o1": {
+"wert": -20.000000000000007,
+"res": 0.0,
+"knoten": 3,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o2": {
+"wert": -20.0,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o3": {
+"wert": -13.315347467636427,
+"res": 0.0,
+"knoten": 15,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.188
+},
+"ao1": {
+"wert": -19.999999999999908,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.016
+},
+"ao2": {
+"wert": 12.044059287416799,
+"res": 0.0,
+"knoten": 43,
+"sim": null,
+"se": null,
+"exakt": false,
+"cpu": 0.594
+}
+}
+},
+"tiger10": {
+"spez": [
+"tiger",
+0.85,
+10.0
+],
+"qmdp_schranke": 179.99999999999977,
+"fib": -5.128205118747588,
+"punkt": -114.47738458550961,
+"punkte": 13,
+"schritte": 303,
+"cpu_schranke": 0.53,
+"v_stern": -114.47741275848998,
+"vektoren": 7,
+"regeln": {
+"blind": {
+"wert": -200.00000929937298,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.281
+},
+"qmdp": {
+"wert": -165.8974358974358,
+"res": 0.0001,
+"knoten": 3,
+"sim": null,
+"se": null,
+"cpu": 0.0
+},
+"mls": {
+"wert": -899.999999999999,
+"res": 0.0001,
+"knoten": 1,
+"sim": null,
+"se": null,
+"cpu": 0.0
+},
+"einmal": {
+"wert": -165.8974358974358,
+"res": 0.0001,
+"knoten": 3,
+"sim": null,
+"se": null,
+"cpu": 0.016
+},
+"pbvi50_s1": {
+"wert": -114.47740348636015,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.656
+},
+"marke50_s1": {
+"wert": -114.47740348636015,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.0
+},
+"pbvi50_s101": {
+"wert": -114.47740348636015,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.703
+},
+"marke50_s101": {
+"wert": -114.47740348636015,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.0
+},
+"pbvi50_s2": {
+"wert": -114.47740348636015,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.703
+},
+"marke50_s2": {
+"wert": -114.47740348636015,
+"res": 0.0001,
+"knoten": 5,
+"sim": null,
+"se": null,
+"punkte": 27,
+"stehen": true,
+"cpu": 0.0
+},
+"o1": {
+"wert": -200.00000000000006,
+"res": 0.0,
+"knoten": 3,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o2": {
+"wert": -196.67500000000007,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o3": {
+"wert": -153.0659425898336,
+"res": 0.0,
+"knoten": 15,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.172
+},
+"ao1": {
+"wert": -165.8974358974358,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.016
+},
+"ao2": {
+"wert": -118.53039363246793,
+"res": 0.0,
+"knoten": 43,
+"sim": null,
+"se": null,
+"exakt": false,
+"cpu": 1.406
+}
+}
+},
+"gang4": {
+"spez": [
+"gang",
+4,
+3,
+0.9,
+-30.0
+],
+"qmdp_schranke": 59.320303864497944,
+"fib": 48.862280987711394,
+"punkt": 36.18961049109574,
+"punkte": 300,
+"schritte": 170,
+"cpu_schranke": 0.98,
+"v_stern": 34.06382416293605,
+"vektoren": 17,
+"regeln": {
+"blind": {
+"wert": 17.73086659877221,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.422
+},
+"qmdp": {
+"wert": 33.790405080845076,
+"res": 0.0001,
+"knoten": 1705,
+"sim": null,
+"se": null,
+"cpu": 0.094
+},
+"mls": {
+"wert": 19.892447555338542,
+"res": 0.0001,
+"knoten": 4655,
+"sim": null,
+"se": null,
+"cpu": 0.125
+},
+"pbvi50_s1": {
+"wert": 34.063830253790925,
+"res": 0.0001,
+"knoten": 1663,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.422
+},
+"marke50_s1": {
+"wert": 34.063830253790925,
+"res": 0.0001,
+"knoten": 1663,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.078
+},
+"pbvi50_s101": {
+"wert": 34.063830253790925,
+"res": 0.0001,
+"knoten": 1663,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.406
+},
+"marke50_s101": {
+"wert": 34.063830253790925,
+"res": 0.0001,
+"knoten": 1663,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.094
+},
+"pbvi50_s2": {
+"wert": 34.063830253790925,
+"res": 0.0001,
+"knoten": 1663,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.406
+},
+"marke50_s2": {
+"wert": 34.063830253790925,
+"res": 0.0001,
+"knoten": 1663,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.094
+},
+"o1": {
+"wert": -19.999999999999968,
+"res": 0.0,
+"knoten": 3,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o2": {
+"wert": 14.620102506581567,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o3": {
+"wert": 22.21162937061384,
+"res": 0.0,
+"knoten": 15,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.422
+},
+"ao1": {
+"wert": 26.432463628318636,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.031
+},
+"ao2": {
+"wert": 31.735122946148394,
+"res": 0.0,
+"knoten": 43,
+"sim": null,
+"se": null,
+"exakt": false,
+"cpu": 2.734
+}
+}
+},
+"gang4_streng": {
+"spez": [
+"gang",
+4,
+3,
+0.7,
+-100.0
+],
+"qmdp_schranke": 59.320303864497944,
+"fib": 36.702783320949,
+"punkt": 21.540767801549205,
+"punkte": 300,
+"schritte": 137,
+"cpu_schranke": 0.84,
+"v_stern": 16.89393465188209,
+"vektoren": 105,
+"regeln": {
+"blind": {
+"wert": 14.1088314182202,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.406
+},
+"qmdp": {
+"wert": 16.50407165291781,
+"res": 0.0001,
+"knoten": 2075,
+"sim": null,
+"se": null,
+"cpu": 0.141
+},
+"mls": {
+"wert": -189.0189575164656,
+"res": 0.001,
+"knoten": 5671,
+"sim": null,
+"se": null,
+"cpu": 0.469
+},
+"pbvi50_s1": {
+"wert": 15.766815051519925,
+"res": 0.0001,
+"knoten": 2268,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.266
+},
+"marke50_s1": {
+"wert": -19.999999999999975,
+"res": 0.0001,
+"knoten": 94,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.016
+},
+"pbvi50_s101": {
+"wert": 16.893794249055635,
+"res": 0.0001,
+"knoten": 1528,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.531
+},
+"marke50_s101": {
+"wert": 16.714247044171284,
+"res": 0.0001,
+"knoten": 1750,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.125
+},
+"pbvi50_s2": {
+"wert": 9.618291248722176,
+"res": 0.0001,
+"knoten": 4077,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.297
+},
+"marke50_s2": {
+"wert": -19.999999999999975,
+"res": 0.0001,
+"knoten": 94,
+"sim": null,
+"se": null,
+"punkte": 50,
+"stehen": true,
+"cpu": 0.016
+},
+"o1": {
+"wert": -19.999999999999986,
+"res": 0.0,
+"knoten": 3,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o2": {
+"wert": -19.999999999999975,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o3": {
+"wert": 6.957454410372499,
+"res": 0.0,
+"knoten": 15,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.422
+},
+"ao1": {
+"wert": -19.999999999999915,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.016
+},
+"ao2": {
+"wert": 6.507065572907726,
+"res": 0.0,
+"knoten": 43,
+"sim": null,
+"se": null,
+"exakt": false,
+"cpu": 2.266
+}
+}
+},
+"gang12": {
+"spez": [
+"gang",
+12,
+11,
+0.7,
+-30.0
+],
+"qmdp_schranke": 7.976049643057994,
+"fib": 4.1781773782603935,
+"punkt": -0.8409203962053705,
+"punkte": 1500,
+"schritte": 66,
+"cpu_schranke": 11.22,
+"regeln": {
+"blind": {
+"wert": -9.535608632824783,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.781
+},
+"qmdp": {
+"wert": -6.536207648284983,
+"res": 0.01,
+"knoten": 3006,
+"sim": null,
+"se": null,
+"cpu": 1.188
+},
+"mls": {
+"wert": -100.27211816543837,
+"res": 0.03,
+"knoten": 19941,
+"sim": null,
+"se": null,
+"cpu": 4.453
+},
+"pbvi100_s1": {
+"wert": -7.115447698615556,
+"res": 0.01,
+"knoten": 6996,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.203
+},
+"marke100_s1": {
+"wert": -19.999999999999975,
+"res": 0.0001,
+"knoten": 14243,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.328
+},
+"pbvi100_s101": {
+"wert": -6.469745525940597,
+"res": 0.01,
+"knoten": 4197,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.969
+},
+"marke100_s101": {
+"wert": -6.472817596872844,
+"res": 0.01,
+"knoten": 4276,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 1.25
+},
+"pbvi100_s2": {
+"wert": -10.883576805248191,
+"res": 0.01,
+"knoten": 15397,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.625
+},
+"marke100_s2": {
+"wert": -19.999999999999975,
+"res": 0.0001,
+"knoten": 14243,
+"sim": null,
+"se": null,
+"punkte": 100,
+"stehen": true,
+"cpu": 0.297
+},
+"o1": {
+"wert": -19.999999999999968,
+"res": 0.0,
+"knoten": 3,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o2": {
+"wert": -19.999999999999964,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.016
+},
+"o3": {
+"wert": -16.827513186238185,
+"res": 0.0,
+"knoten": 15,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 2.312
+},
+"ao1": {
+"wert": -19.999999999999915,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.188
+},
+"ao2": {
+"wert": -14.603945507273334,
+"res": 0.0,
+"knoten": 43,
+"sim": null,
+"se": null,
+"exakt": false,
+"cpu": 23.766
+}
+}
+},
+"gang8_mitte": {
+"spez": [
+"gang",
+8,
+4,
+0.9,
+-30.0
+],
+"qmdp_schranke": 42.69021597006463,
+"fib": 14.182244634756616,
+"punkt": 7.491715761427418,
+"punkte": 1500,
+"schritte": 30,
+"cpu_schranke": 8.16,
+"regeln": {
+"blind": {
+"wert": -19.860823782413746,
+"res": 0.0001,
+"knoten": null,
+"sim": null,
+"se": null,
+"cpu": 0.781
+},
+"qmdp": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"cpu": 1.234
+},
+"mls": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -71.04465842119095,
+"se": 0.902649626390125,
+"cpu": 1.281
+},
+"pbvi100_s1": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.659032860419458,
+"se": 0.12436185578754419,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.25
+},
+"marke100_s1": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.625
+},
+"pbvi100_s101": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.659032860419458,
+"se": 0.12436185578754419,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.953
+},
+"marke100_s101": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.484
+},
+"pbvi100_s2": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.659032860419458,
+"se": 0.12436185578754419,
+"punkte": 100,
+"stehen": true,
+"cpu": 3.156
+},
+"marke100_s2": {
+"wert": null,
+"res": null,
+"knoten": null,
+"sim": -19.99088890051029,
+"se": 1.1240288649509236e-16,
+"punkte": 100,
+"stehen": true,
+"cpu": 2.312
+},
+"o1": {
+"wert": -19.99999999999997,
+"res": 0.0,
+"knoten": 3,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o2": {
+"wert": -19.999999999999957,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.0
+},
+"o3": {
+"wert": -19.99999999999993,
+"res": 0.0,
+"knoten": 15,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 1.219
+},
+"ao1": {
+"wert": -19.999999999999737,
+"res": 0.0,
+"knoten": 7,
+"sim": null,
+"se": null,
+"exakt": true,
+"cpu": 0.125
+},
+"ao2": {
+"wert": -19.999999999999964,
+"res": 0.0,
+"knoten": 43,
+"sim": null,
+"se": null,
+"exakt": false,
+"cpu": 6.359
+}
+}
+}
+}
+}

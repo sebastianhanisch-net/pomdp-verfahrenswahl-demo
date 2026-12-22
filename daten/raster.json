@@ -1,0 +1,383 @@
+{
+"stand": "2026-12-22",
+"rechner": "ein fremdbelasteter Rechner",
+"einheit": "Prozessorsekunden",
+"gang": [
+{
+"n": 3,
+"ziel": 2,
+"q": 0.55,
+"ok": true,
+"cpu": 0.47,
+"grenze": 20
+},
+{
+"n": 3,
+"ziel": 2,
+"q": 0.7,
+"ok": true,
+"cpu": 0.56,
+"grenze": 20
+},
+{
+"n": 3,
+"ziel": 2,
+"q": 0.8,
+"ok": true,
+"cpu": 0.45,
+"grenze": 20
+},
+{
+"n": 3,
+"ziel": 2,
+"q": 0.9,
+"ok": true,
+"cpu": 0.5,
+"grenze": 20
+},
+{
+"n": 3,
+"ziel": 2,
+"q": 0.95,
+"ok": true,
+"cpu": 0.47,
+"grenze": 20
+},
+{
+"n": 3,
+"ziel": 2,
+"q": 1.0,
+"ok": true,
+"cpu": 0.69,
+"grenze": 20
+},
+{
+"n": 4,
+"ziel": 3,
+"q": 0.55,
+"ok": true,
+"cpu": 0.94,
+"grenze": 20
+},
+{
+"n": 4,
+"ziel": 3,
+"q": 0.7,
+"ok": true,
+"cpu": 1.27,
+"grenze": 20
+},
+{
+"n": 4,
+"ziel": 3,
+"q": 0.8,
+"ok": true,
+"cpu": 15.86,
+"grenze": 20
+},
+{
+"n": 4,
+"ziel": 3,
+"q": 0.9,
+"ok": true,
+"cpu": 0.73,
+"grenze": 20
+},
+{
+"n": 4,
+"ziel": 3,
+"q": 0.95,
+"ok": true,
+"cpu": 0.53,
+"grenze": 20
+},
+{
+"n": 4,
+"ziel": 3,
+"q": 1.0,
+"ok": true,
+"cpu": 0.59,
+"grenze": 20
+},
+{
+"n": 5,
+"ziel": 4,
+"q": 0.55,
+"ok": false,
+"cpu": 41.95,
+"grenze": 20
+},
+{
+"n": 5,
+"ziel": 4,
+"q": 0.7,
+"ok": false,
+"cpu": 15.86,
+"grenze": 20,
+"grund": "groesse"
+},
+{
+"n": 5,
+"ziel": 4,
+"q": 0.8,
+"ok": false,
+"cpu": 26.2,
+"grenze": 20
+},
+{
+"n": 5,
+"ziel": 4,
+"q": 0.9,
+"ok": true,
+"cpu": 6.16,
+"grenze": 20
+},
+{
+"n": 5,
+"ziel": 4,
+"q": 0.95,
+"ok": true,
+"cpu": 2.62,
+"grenze": 20
+},
+{
+"n": 5,
+"ziel": 4,
+"q": 1.0,
+"ok": true,
+"cpu": 0.62,
+"grenze": 20
+},
+{
+"n": 6,
+"ziel": 5,
+"q": 0.55,
+"ok": false,
+"cpu": 27.84,
+"grenze": 20
+},
+{
+"n": 6,
+"ziel": 5,
+"q": 0.7,
+"ok": false,
+"cpu": 18.7,
+"grenze": 20,
+"grund": "groesse"
+},
+{
+"n": 6,
+"ziel": 5,
+"q": 0.8,
+"ok": false,
+"cpu": 14.53,
+"grenze": 20,
+"grund": "groesse"
+},
+{
+"n": 6,
+"ziel": 5,
+"q": 1.0,
+"ok": true,
+"cpu": 0.52,
+"grenze": 20
+},
+{
+"n": 6,
+"ziel": 5,
+"q": 0.95,
+"ok": false,
+"cpu": 25.47,
+"grenze": 20
+},
+{
+"n": 6,
+"ziel": 5,
+"q": 0.9,
+"ok": false,
+"cpu": 197.69,
+"grenze": 20
+}
+],
+"gang_groesser": [
+{
+"n": 8,
+"ziel": 7,
+"q": 0.7,
+"ok": false,
+"cpu": 37.41,
+"grenze": 10
+},
+{
+"n": 8,
+"ziel": 7,
+"q": 0.9,
+"ok": false,
+"cpu": 24.92,
+"grenze": 10
+},
+{
+"n": 12,
+"ziel": 11,
+"q": 0.7,
+"ok": false,
+"cpu": 283.05,
+"grenze": 10
+},
+{
+"n": 12,
+"ziel": 11,
+"q": 0.9,
+"ok": false,
+"cpu": 133.98,
+"grenze": 10
+},
+{
+"n": 8,
+"ziel": 4,
+"q": 0.9,
+"ok": false,
+"cpu": 50.11,
+"grenze": 10
+},
+{
+"n": 12,
+"ziel": 6,
+"q": 0.9,
+"ok": true,
+"cpu": 1.53,
+"grenze": 10,
+"v_stern": -20.00000716651262,
+"v_blind": -20.00000926168154
+}
+],
+"gang_lang": [],
+"zufall": [
+{
+"S": 2,
+"O": 2,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 2,
+"O": 3,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 2,
+"O": 4,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 3,
+"O": 2,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 3,
+"O": 3,
+"fertig": 9,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 3,
+"O": 4,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 4,
+"O": 2,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 4,
+"O": 3,
+"fertig": 9,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 4,
+"O": 4,
+"fertig": 3,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 6,
+"O": 2,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 6,
+"O": 3,
+"fertig": 5,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 6,
+"O": 4,
+"fertig": 1,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 8,
+"O": 2,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 8,
+"O": 3,
+"fertig": 8,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 8,
+"O": 4,
+"fertig": 2,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 12,
+"O": 2,
+"fertig": 10,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 12,
+"O": 3,
+"fertig": 3,
+"gerechnet": 10,
+"grenze": 5
+},
+{
+"S": 12,
+"O": 4,
+"fertig": 0,
+"gerechnet": 1,
+"grenze": 5
+}
+]
+}
